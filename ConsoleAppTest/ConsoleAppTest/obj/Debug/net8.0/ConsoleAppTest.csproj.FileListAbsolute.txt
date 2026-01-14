@@ -1,0 +1,15 @@
+C:\Users\RJR102\Documents\GitHub\HelloWorld\ConsoleAppTest\ConsoleAppTest\bin\Debug\net8.0\ConsoleAppTest.exe
+C:\Users\RJR102\Documents\GitHub\HelloWorld\ConsoleAppTest\ConsoleAppTest\bin\Debug\net8.0\ConsoleAppTest.deps.json
+C:\Users\RJR102\Documents\GitHub\HelloWorld\ConsoleAppTest\ConsoleAppTest\bin\Debug\net8.0\ConsoleAppTest.runtimeconfig.json
+C:\Users\RJR102\Documents\GitHub\HelloWorld\ConsoleAppTest\ConsoleAppTest\bin\Debug\net8.0\ConsoleAppTest.dll
+C:\Users\RJR102\Documents\GitHub\HelloWorld\ConsoleAppTest\ConsoleAppTest\bin\Debug\net8.0\ConsoleAppTest.pdb
+C:\Users\RJR102\Documents\GitHub\HelloWorld\ConsoleAppTest\ConsoleAppTest\obj\Debug\net8.0\ConsoleAppTest.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\RJR102\Documents\GitHub\HelloWorld\ConsoleAppTest\ConsoleAppTest\obj\Debug\net8.0\ConsoleAppTest.AssemblyInfoInputs.cache
+C:\Users\RJR102\Documents\GitHub\HelloWorld\ConsoleAppTest\ConsoleAppTest\obj\Debug\net8.0\ConsoleAppTest.AssemblyInfo.cs
+C:\Users\RJR102\Documents\GitHub\HelloWorld\ConsoleAppTest\ConsoleAppTest\obj\Debug\net8.0\ConsoleAppTest.csproj.CoreCompileInputs.cache
+C:\Users\RJR102\Documents\GitHub\HelloWorld\ConsoleAppTest\ConsoleAppTest\obj\Debug\net8.0\ConsoleAppTest.sourcelink.json
+C:\Users\RJR102\Documents\GitHub\HelloWorld\ConsoleAppTest\ConsoleAppTest\obj\Debug\net8.0\ConsoleAppTest.dll
+C:\Users\RJR102\Documents\GitHub\HelloWorld\ConsoleAppTest\ConsoleAppTest\obj\Debug\net8.0\refint\ConsoleAppTest.dll
+C:\Users\RJR102\Documents\GitHub\HelloWorld\ConsoleAppTest\ConsoleAppTest\obj\Debug\net8.0\ConsoleAppTest.pdb
+C:\Users\RJR102\Documents\GitHub\HelloWorld\ConsoleAppTest\ConsoleAppTest\obj\Debug\net8.0\ConsoleAppTest.genruntimeconfig.cache
+C:\Users\RJR102\Documents\GitHub\HelloWorld\ConsoleAppTest\ConsoleAppTest\obj\Debug\net8.0\ref\ConsoleAppTest.dll
